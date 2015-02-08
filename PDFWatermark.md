@@ -11,10 +11,17 @@
 #### __construct
 
 <code>
- __construct()
+[void](http://php.net/manual/en/class.void.php) __construct($file)
 </code>
 
+Creates an instance of the watermark
 
+##### Arguments
+
+<table>
+  <tr>
+    <th>Name</th><th>Type</th><th>Description</th>
+  </tr><tr><td>$file</td><td>string</td><td>path to the image file</td></tr></table>
 
 #### setPosition
 
@@ -86,5 +93,4 @@ Returns the watermark's height
 </code>
 
 Returns the watermark's width
-
 
