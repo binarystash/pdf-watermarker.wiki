@@ -69,23 +69,10 @@ private mixed $_watermark
 * Visibility: **private**
 
 
-### $_startPage
+### $_specificPages
 
 ```
-private mixed $_startPage
-```
-
-
-
-
-
-* Visibility: **private**
-
-
-### $_endPage
-
-```
-private mixed $_endPage
+private mixed $_specificPages
 ```
 
 
