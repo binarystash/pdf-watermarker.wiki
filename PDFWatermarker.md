@@ -147,6 +147,20 @@ Loop through the pages while applying the watermark
 
 
 
+### \PDFWatermarker::_getTotalPages()
+
+```
+mixed PDFWatermarker::\PDFWatermarker::_getTotalPages()()
+```
+
+
+
+
+
+* Visibility: **private**
+
+
+
 ### \PDFWatermarker::_importPage()
 
 ```
