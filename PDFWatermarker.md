@@ -1,9 +1,9 @@
 PDFWatermarker
 ===============
 
+pdfwatermarker.php
 
-
-
+This class applies PDFWatermark to the file
 
 
 * Class name: PDFWatermarker
