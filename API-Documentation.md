@@ -1,5 +1,5 @@
 API Index
 =========
 
-* [PDFWatermark](PDFWatermark.md)
-* [PDFWatermarker](PDFWatermarker.md)
+* [PDFWatermark](https://github.com/binarystash/pdf-watermarker/wiki/PDFWatermark)
+* [PDFWatermarker](https://github.com/binarystash/pdf-watermarker/wiki/PDFWatermarker)
