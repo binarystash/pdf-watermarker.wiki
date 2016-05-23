@@ -1,96 +1,261 @@
+PDFWatermark
 ===============
 
-### Properties
+pdfwatermark.php
+
+This class defines properties of a watermark
+
+
+* Class name: PDFWatermark
+* Namespace: 
+
+
+
+
+
+Properties
 ----------
 
 
+### $_file
 
-### Methods
-----------
+```
+private mixed $_file
+```
 
-#### __construct
 
-<code>
-[void](http://php.net/manual/en/class.void.php) __construct($file)
-</code>
+
+
+
+* Visibility: **private**
+
+
+### $_height
+
+```
+private mixed $_height
+```
+
+
+
+
+
+* Visibility: **private**
+
+
+### $_width
+
+```
+private mixed $_width
+```
+
+
+
+
+
+* Visibility: **private**
+
+
+### $_position
+
+```
+private mixed $_position
+```
+
+
+
+
+
+* Visibility: **private**
+
+
+### $_asBackground
+
+```
+private mixed $_asBackground
+```
+
+
+
+
+
+* Visibility: **private**
+
+
+Methods
+-------
+
+
+### \PDFWatermark::__construct()
+
+```
+void PDFWatermark::\PDFWatermark::__construct()(string $file)
+```
 
 Creates an instance of the watermark
 
-##### Arguments
 
-<table>
-  <tr>
-    <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$file</td><td>string</td><td>path to the image file</td></tr></table>
 
-#### setPosition
+* Visibility: **public**
 
-<code>
-[void](http://php.net/manual/en/class.void.php) setPosition($position)
-</code>
+#### Arguments
+
+* $file **string** - &lt;ul&gt;
+&lt;li&gt;path to the image file&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+### \PDFWatermark::_prepareImage()
+
+```
+void PDFWatermark::\PDFWatermark::_prepareImage()($file)
+```
+
+Configure or check the image's properties
+
+
+
+* Visibility: **private**
+
+#### Arguments
+
+* $file **mixed**
+
+
+
+### \PDFWatermark::_getImageSize()
+
+```
+void PDFWatermark::\PDFWatermark::_getImageSize()($image)
+```
+
+Assess the watermark's dimensions
+
+
+
+* Visibility: **private**
+
+#### Arguments
+
+* $image **mixed**
+
+
+
+### \PDFWatermark::setPosition()
+
+```
+void PDFWatermark::\PDFWatermark::setPosition()(string $position)
+```
 
 Set the watermark's position
 
-##### Arguments
 
-<table>
-  <tr>
-    <th>Name</th><th>Type</th><th>Description</th>
-  </tr><tr><td>$position</td><td>string</td><td>'center','topright', 'topleft', 'bottomright', 'bottomleft'</td></tr></table>
 
-#### setAsBackground
+* Visibility: **public**
 
-<code>
-[void](http://php.net/manual/en/class.void.php) setAsBackground()
-</code>
+#### Arguments
+
+* $position **string** - &lt;ul&gt;
+&lt;li&gt;&#039;center&#039;,&#039;topright&#039;, &#039;topleft&#039;, &#039;bottomright&#039;, &#039;bottomleft&#039;&lt;/li&gt;
+&lt;/ul&gt;
+
+
+
+### \PDFWatermark::setAsBackground()
+
+```
+void PDFWatermark::\PDFWatermark::setAsBackground()()
+```
 
 Apply the watermark below the PDF's content
 
-#### setAsOverlay
 
-<code>
-[void](http://php.net/manual/en/class.void.php) setAsOverlay()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::setAsOverlay()
+
+```
+void PDFWatermark::\PDFWatermark::setAsOverlay()()
+```
 
 Apply the watermark over the PDF's content
 
-#### usedAsBackground
 
-<code>
-[boolean](http://php.net/manual/en/class.boolean.php) usedAsBackground()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::usedAsBackground()
+
+```
+boolean PDFWatermark::\PDFWatermark::usedAsBackground()()
+```
 
 Checks if the watermark is used as a background
 
-#### getPosition
 
-<code>
-string getPosition()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::getPosition()
+
+```
+string PDFWatermark::\PDFWatermark::getPosition()()
+```
 
 Returns the watermark's position
 
-#### getFilePath
 
-<code>
-string getFilePath()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::getFilePath()
+
+```
+string PDFWatermark::\PDFWatermark::getFilePath()()
+```
 
 Returns the watermark's file path
 
-#### getHeight
 
-<code>
-[integer](http://php.net/manual/en/class.integer.php) getHeight()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::getHeight()
+
+```
+integer PDFWatermark::\PDFWatermark::getHeight()()
+```
 
 Returns the watermark's height
 
-#### getWidth
 
-<code>
-[integer](http://php.net/manual/en/class.integer.php) getWidth()
-</code>
+
+* Visibility: **public**
+
+
+
+### \PDFWatermark::getWidth()
+
+```
+integer PDFWatermark::\PDFWatermark::getWidth()()
+```
 
 Returns the watermark's width
+
+
+
+* Visibility: **public**
+
 
