@@ -19,9 +19,7 @@ Properties
 
 ### $_file
 
-```
-private mixed $_file
-```
+    private mixed $_file
 
 
 
@@ -32,9 +30,7 @@ private mixed $_file
 
 ### $_height
 
-```
-private mixed $_height
-```
+    private mixed $_height
 
 
 
@@ -45,9 +41,7 @@ private mixed $_height
 
 ### $_width
 
-```
-private mixed $_width
-```
+    private mixed $_width
 
 
 
@@ -58,9 +52,7 @@ private mixed $_width
 
 ### $_position
 
-```
-private mixed $_position
-```
+    private mixed $_position
 
 
 
@@ -71,9 +63,7 @@ private mixed $_position
 
 ### $_asBackground
 
-```
-private mixed $_asBackground
-```
+    private mixed $_asBackground
 
 
 
@@ -86,11 +76,9 @@ Methods
 -------
 
 
-### \PDFWatermark::__construct()
+### __construct
 
-```
-void PDFWatermark::\PDFWatermark::__construct()(string $file)
-```
+    void PDFWatermark::__construct(string $file)
 
 Creates an instance of the watermark
 
@@ -98,19 +86,17 @@ Creates an instance of the watermark
 
 * Visibility: **public**
 
-#### Arguments
 
+#### Arguments
 * $file **string** - &lt;ul&gt;
 &lt;li&gt;path to the image file&lt;/li&gt;
 &lt;/ul&gt;
 
 
 
-### \PDFWatermark::_prepareImage()
+### _prepareImage
 
-```
-void PDFWatermark::\PDFWatermark::_prepareImage()($file)
-```
+    void PDFWatermark::_prepareImage($file)
 
 Configure or check the image's properties
 
@@ -118,17 +104,15 @@ Configure or check the image's properties
 
 * Visibility: **private**
 
-#### Arguments
 
+#### Arguments
 * $file **mixed**
 
 
 
-### \PDFWatermark::_getImageSize()
+### _getImageSize
 
-```
-void PDFWatermark::\PDFWatermark::_getImageSize()($image)
-```
+    void PDFWatermark::_getImageSize($image)
 
 Assess the watermark's dimensions
 
@@ -136,17 +120,15 @@ Assess the watermark's dimensions
 
 * Visibility: **private**
 
-#### Arguments
 
+#### Arguments
 * $image **mixed**
 
 
 
-### \PDFWatermark::setPosition()
+### setPosition
 
-```
-void PDFWatermark::\PDFWatermark::setPosition()(string $position)
-```
+    void PDFWatermark::setPosition(string $position)
 
 Set the watermark's position
 
@@ -154,19 +136,17 @@ Set the watermark's position
 
 * Visibility: **public**
 
-#### Arguments
 
+#### Arguments
 * $position **string** - &lt;ul&gt;
 &lt;li&gt;&#039;center&#039;,&#039;topright&#039;, &#039;topleft&#039;, &#039;bottomright&#039;, &#039;bottomleft&#039;&lt;/li&gt;
 &lt;/ul&gt;
 
 
 
-### \PDFWatermark::setAsBackground()
+### setAsBackground
 
-```
-void PDFWatermark::\PDFWatermark::setAsBackground()()
-```
+    void PDFWatermark::setAsBackground()
 
 Apply the watermark below the PDF's content
 
@@ -176,11 +156,10 @@ Apply the watermark below the PDF's content
 
 
 
-### \PDFWatermark::setAsOverlay()
 
-```
-void PDFWatermark::\PDFWatermark::setAsOverlay()()
-```
+### setAsOverlay
+
+    void PDFWatermark::setAsOverlay()
 
 Apply the watermark over the PDF's content
 
@@ -190,11 +169,10 @@ Apply the watermark over the PDF's content
 
 
 
-### \PDFWatermark::usedAsBackground()
 
-```
-boolean PDFWatermark::\PDFWatermark::usedAsBackground()()
-```
+### usedAsBackground
+
+    boolean PDFWatermark::usedAsBackground()
 
 Checks if the watermark is used as a background
 
@@ -204,11 +182,10 @@ Checks if the watermark is used as a background
 
 
 
-### \PDFWatermark::getPosition()
 
-```
-string PDFWatermark::\PDFWatermark::getPosition()()
-```
+### getPosition
+
+    string PDFWatermark::getPosition()
 
 Returns the watermark's position
 
@@ -218,11 +195,10 @@ Returns the watermark's position
 
 
 
-### \PDFWatermark::getFilePath()
 
-```
-string PDFWatermark::\PDFWatermark::getFilePath()()
-```
+### getFilePath
+
+    string PDFWatermark::getFilePath()
 
 Returns the watermark's file path
 
@@ -232,11 +208,10 @@ Returns the watermark's file path
 
 
 
-### \PDFWatermark::getHeight()
 
-```
-integer PDFWatermark::\PDFWatermark::getHeight()()
-```
+### getHeight
+
+    integer PDFWatermark::getHeight()
 
 Returns the watermark's height
 
@@ -246,16 +221,16 @@ Returns the watermark's height
 
 
 
-### \PDFWatermark::getWidth()
 
-```
-integer PDFWatermark::\PDFWatermark::getWidth()()
-```
+### getWidth
+
+    integer PDFWatermark::getWidth()
 
 Returns the watermark's width
 
 
 
 * Visibility: **public**
+
 
 
