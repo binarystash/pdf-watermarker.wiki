@@ -88,9 +88,7 @@ Creates an instance of the watermark
 
 
 #### Arguments
-* $file **string** - &lt;ul&gt;
-&lt;li&gt;path to the image file&lt;/li&gt;
-&lt;/ul&gt;
+* $file **string** - path to the image file
 
 
 
@@ -138,8 +136,7 @@ Set the watermark's position
 
 
 #### Arguments
-* $position **string** - &lt;ul&gt;
-&lt;li&gt;&#039;center&#039;,&#039;topright&#039;, &#039;topleft&#039;, &#039;bottomright&#039;, &#039;bottomleft&#039;&lt;/li&gt;
+* $position **string** - center,topright,topleft,bottomright,bottomleft
 &lt;/ul&gt;
 
 
