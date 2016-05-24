@@ -137,7 +137,6 @@ Set the watermark's position
 
 #### Arguments
 * $position **string** - center,topright,topleft,bottomright,bottomleft
-&lt;/ul&gt;
 
 
 
