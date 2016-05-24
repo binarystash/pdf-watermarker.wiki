@@ -102,7 +102,7 @@ Creates an instance of the watermarker
 
 * $originalPdf **mixed**
 * $newPdf **mixed**
-* $watermark **mixed** - &lt;p&gt;Watermark - watermark object&lt;/p&gt;
+* $watermark **mixed** - Watermark - watermark object
 
 
 
@@ -162,9 +162,7 @@ Import page
 
 #### Arguments
 
-* $page_number **integer** - &lt;ul&gt;
-&lt;li&gt;page number&lt;/li&gt;
-&lt;/ul&gt;
+* $page_number **integer** - page number
 
 
 
@@ -182,12 +180,8 @@ Apply the watermark to a specific page
 
 #### Arguments
 
-* $page_number **integer** - &lt;ul&gt;
-&lt;li&gt;page number&lt;/li&gt;
-&lt;/ul&gt;
-* $watermark_visible **boolean** - &lt;ul&gt;
-&lt;li&gt;(optional) Make the watermark visible. True by default.&lt;/li&gt;
-&lt;/ul&gt;
+* $page_number **integer** - page number
+* $watermark_visible **boolean** - (optional) Make the watermark visible. True by default.
 
 
 
@@ -205,16 +199,10 @@ Calculate the coordinates of the watermark's position
 
 #### Arguments
 
-* $wWidth **integer** - &lt;ul&gt;
-&lt;li&gt;watermark&#039;s width&lt;/li&gt;
-&lt;/ul&gt;
-* $wHeight **integer** - &lt;ul&gt;
-&lt;li&gt;watermark&#039;s height&lt;/li&gt;
-&lt;/ul&gt;
-* $tWidth **integer** - &lt;ul&gt;
-&lt;li&gt;page width&lt;/li&gt;
-&lt;/ul&gt;
-* $tHeight **mixed**
+* $wWidth **integer** - watermark's width
+* $wHeight **integer** - watermark's height
+* $tWidth **integer** - page width
+* $tHeight **integer** - page height
 
 
 
@@ -232,12 +220,8 @@ Set page range
 
 #### Arguments
 
-* $startPage **integer** - &lt;ul&gt;
-&lt;li&gt;the first page to be watermarked&lt;/li&gt;
-&lt;/ul&gt;
-* $endPage **integer** - &lt;ul&gt;
-&lt;li&gt;(optional) the last page to be watermarked&lt;/li&gt;
-&lt;/ul&gt;
+* $startPage **integer** - the first page to be watermarked
+* $endPage **integer** - (optional) the last page to be watermarked
 
 
 
